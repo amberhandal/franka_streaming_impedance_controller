@@ -1,3 +1,8 @@
+> **Fork notice:** this repository is a fork of [aravindramaswami2030/franka_streaming_impedance_controller](https://github.com/aravindramaswami2030/franka_streaming_impedance_controller).
+> It is the arm controller for [HSA-UMI](https://github.com/amberhandal/HSA-UMI), which uses it as the
+> `external/franka_streaming_impedance_controller` submodule. The fork pins the version HSA-UMI is built and run
+> against on the Franka arm, plus fixes that HSA-UMI's build needs. The upstream README follows.
+
 # franka_streaming_impedance_controller
 
 A streaming Cartesian impedance controller for the Franka FR3, driven by **absolutely-timed pose
